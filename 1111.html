@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المنتجات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Tech Store</div>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="projects.html">تم التنفيذ</a>
+        <a href="about.html">نبذة عنا</a>
+        <a href="contact.html">اتصل بنا</a>
+        <a href="cart.html">السلة 🛒</a>
+    </nav>
+</header>
+
+<h1 class="title">منتجاتنا</h1>
+
+<section class="products">
+
+<div class="product-card">
+   <img src="images/photo.jpg" alt="هاتف">
+    <h3>iPhone 15</h3>
+    <p>هاتف ذكي حديث</p>
+    <span>900$</span>
+    <button onclick="addToCart('iPhone 15',900)">إضافة للسلة</button>
+</div>
+
+<div class="product-card">
+    <img src="images/photo.jpg" alt="لابتوب">
+    <h3>iPad Pro</h3>
+    <p>جهاز لوحي احترافي</p>
+    <span>700$</span>
+    <button onclick="addToCart('iPad Pro',700)">إضافة للسلة</button>
+</div>
+
+<div class="product-card">
+    <img src="images/photo.jpg" alt="تابلت تعليمي">
+    <h3>Tablet Samsung</h3>
+    <p>تابلت تعليمي</p>
+    <span>450$</span>
+    <button onclick="addToCart('Tablet Samsung',450)">إضافة للسلة</button>
+</div>
+
+<div class="product-card">
+    <img src="images/photo.jpg" alt="سماعات الإلكترونية">
+    <h3>سماعات إلكترونية</h3>
+    <p>إكسسوارات حديثة</p>
+    <span>120$</span>
+    <button onclick="addToCart('سماعات',120)">إضافة للسلة</button>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
